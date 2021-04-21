@@ -1,4 +1,26 @@
 # Startup
+To use this bot you need to obtain following:
+1. API ID
+2. API Hash  
+
+You can get them here: https://core.telegram.org/api/obtaining_api_id  
+
+Put obtained credentials to `config.py`.  
+Example:
+```
+API_ID = 1234567
+API_HASH = 'qwertyuiop12384sa'
+```
+
+By default bot has weather module enabled. To use it you need to also obtain OpenWeatherMap API key.  
+You can get it by setting up an account on https://home.openweathermap.org/users/sign_in, then you can get a free API key in the settings.
+
+Put obtained API key to corresponding block in config file. Example:
+```
+OWM = 'ddd929sdi2111abcd777788'
+```  
+
+# Modules  
 If you don't plan to use any particular module, insert its name in IGNORED list located in `config.py`. You can look up for modules in `awful-bot/core/modules/` directory.  
 
 If I wanted to disable evaluation module and tesseract module, my list would look like that:  
