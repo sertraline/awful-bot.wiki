@@ -60,12 +60,15 @@ Chat message ID is marked with red color. In edited messages it is located behin
 Old log files (timedelta day=-2) will be packed in .zip file with corresponding filename.
 
 ### Private commands
+[Back to contents](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
 
 Private commands work only if they are sent by yourself to yourself, i.e to 'Saved Messages' dialog.  
 
 Send `!private` to yourself to get a list of all available private commands.  
 
 #### Saving media
+[Back to contents](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
+
 You can track a specific user for media. You can do it manually or through simple interaction interface.  
 
 For manual track you have to know user ID, which can be found in 4 ways:  
@@ -82,6 +85,8 @@ Knowing the ID, you can use the following:
 After that, all images and voices from 123456789 will be fetched in separate folders, and, if SFTP is enabled, uploaded to a remote SFTP server. All `track` commands will forward tracked message to 'Saved Messages' dialog.  
 
 #### Interaction
+[Back to contents](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
+
 Using `!ids` and `!dialogs` commands you will call a simple interaction interface which you can navigate through using commands `next` to get next page of items (if available) or `get row` to select rows in displayed table.  
 
 The table looks like that:  
@@ -96,6 +101,8 @@ To select any of two items you would type `get 1` or `get 2` in the chat it was 
 Using `!ids` and `!dialogs` in the chat, the result of your selection will give you ability to get selected user info, add to blacklist, whitelist or set him on track for media.  
 
 #### List management
+[Back to contents](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
+
 Manage your whitelist, blacklist and track lists by using `!manage` command. Using it without arguments will display available lists for management:  
 ```
 whitelist
@@ -108,6 +115,8 @@ msg_tracker
 Then you can use `!manage msg_tracker` to get a list of chats and users which messages are being tracked.  
 
 #### Messages removal
+[Back to contents](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
+
 To remove N messages from the chat you want, you can use `!remove`.  
 
 To remove 10000 messages from `testchat`:  
@@ -116,12 +125,15 @@ To remove 10000 messages from `testchat`:
 Instead of username (`@testchat`) IDs can be used as well.  
 
 #### Accessing log file
+[Back to contents](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
+
 If bot is hosted on a remote server you can access its log file.
 
 Send `!log` to get your current log file.
 Send `!last` to get last 8 events from the log file or `!last N` to get last N events: `!last 15`
 
 ## Public commands usage
+[Back to contents](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
 
 You can change the ending (@moe) and the beginning (!) of command in `config.py`. 
 
