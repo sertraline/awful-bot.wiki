@@ -200,7 +200,14 @@ Rotates image to specified degree.
       !image resize 2 2
       interpolation: cubic, linear, lanczos, nearest
 ```  
-Returns resized image, has limits to avoid OOM.  
+Returns resized image, has limits to avoid OOM.
+  
+**When applied to video**: `!image resize fx fy [/*]`  
+Returns resized gif (gifs are stored as mp4). / specifies downscale filter. * specifies upscale filter. Applies downscale when no filter is specified.  
+
+To make gif 2x smaller: `!image resize 2 2 /`  
+To make gif 2x larger: `!image resize 2 2 *`  
+**Requires ffmpeg to be installed on host server.**
 
 
 `!image denoise [filter_strength]: !image denoise 13`  
