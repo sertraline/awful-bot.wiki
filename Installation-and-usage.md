@@ -187,7 +187,7 @@ Responds to this command with replies defined in `config.py`.
 
 #### [Image tools](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
 `!image grayscale`  
-Returns grayscale image for image you used this command to.  
+Returns grayscale image for image you applied this command to.  
 
 
 `!image rotate [degree]: !image rotate 90`  
