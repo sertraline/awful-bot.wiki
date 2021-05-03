@@ -9,9 +9,7 @@
     2. Enter venv:
         * `source env/bin/activate` on Linux
         * `env\Scripts\Activate.ps1` on Windows (Powershell, use Activate.bat for CMD)
-    3. Install requirements:  
-        * `pip install -r requirements.txt` on Linux  
-        * `pip install -r requirements_windows.txt` on Windows
+    3. Install requirements: `pip install -r requirements.txt`  
 3. Edit `config.py` according to configuration entry: [[Bot configuration]]
 4. Log in, enter your phone number and login code: `python3 bot.py`
 
