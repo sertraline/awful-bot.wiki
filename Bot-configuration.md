@@ -60,7 +60,7 @@ tesseract-ocr-deu tesseract-ocr-ara
 Remove 'tesseract' from IGNORED list in config.py.  
 
 # Eval
-This bot provides `evaluate.py` module which uses `eval()` to calculate received expressions. Eval is not safe, however the command is being processed by regex before execution. Eval itself is being isolated globals and locals and is being launched in a separate process which is terminated if it takes >3 seconds to execute.  
+This bot provides `evaluate.py` module which uses `eval()` to calculate received expressions. Eval is not safe, however the command is being processed by regex before execution. Eval itself is being isolated from globals and locals and is being launched in a separate process which is terminated if it takes >3 seconds to execute.  
 
 If you want to use this module anyway, remove `'evaluate'` from the IGNORED list in `config.py` so it will be loaded on the next bot launch.  
 
