@@ -139,7 +139,7 @@ Returns IP of specified domain name.
 
 #### [Eval](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
 `!eval 2+2`  
-Evaluates expression: accepts only math symbols.  
+Evaluates expression: has restrictions on input to protect itself from unsafe execution. 
 
 #### [Weather](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
 `!weather@moe Moscow`  
