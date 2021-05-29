@@ -39,6 +39,7 @@ For Windows: `python bot.py`
     * [Youtube downloads](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#youtube-dl)
     * [VK downloads](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#vk-dl)
     * [Ping](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#ping)
+    * [Shazam](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#shazam)
     * [Image tools](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#image-tools)
 
 ### [Logging](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
@@ -184,6 +185,9 @@ Download audios from VK post:
 #### [Ping](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
 `!ping`  
 Responds to this command with replies defined in `config.py`.  
+
+#### [Shazam](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)
+`!shazam <song>` or reply with `!shazam` to song.  
 
 #### [Image tools](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
 `!image grayscale`  
