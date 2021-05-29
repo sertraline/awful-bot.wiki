@@ -60,11 +60,9 @@ tesseract-ocr-deu tesseract-ocr-ara
 Remove 'tesseract' from IGNORED list in config.py.  
 
 # Eval
-This bot provides `evaluate.py` module which uses `eval()` to calculate received expressions. Eval is not safe, however the command is being processed by regex before execution (`sub [^\d\.\*\+\-\/\(\)]`). Eval itself is being isolated from __builtins__: `{'__builtins__': None}` and being launched in a separate process which is terminated if it takes >3 seconds to execute.  
+This bot provides `evaluate.py` module which uses `eval()` to calculate received expressions. Eval is not safe, however the command is being processed by regex before execution. Eval itself is being isolated globals and locals and is being launched in a separate process which is terminated if it takes >3 seconds to execute.  
 
-End user has no access to commands different from digits and math operands, so in theory there should be no possibility of retrieving builtins back.  
-
-If you don't want to use this module anyway, add `'evaluate'` to the IGNORED list in `config.py` so it won't be loaded at the next bot launch.  
+If you want to use this module anyway, remove `'evaluate'` from the IGNORED list in `config.py` so it will be loaded on the next bot launch.  
 
 
 # VK API
