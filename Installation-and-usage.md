@@ -42,6 +42,7 @@ For Windows: `python bot.py`
     * [Ping](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#ping)
     * [Shazam](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#shazam)
     * [Image tools](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#image-tools)
+    * [Video tools](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#video-tools)
 
 ### [Logging](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
 Bot will log user `is_joined` and `is_left` events, message edits, filetype+filesize, stickers (only the name).
@@ -211,15 +212,7 @@ Rotates image to specified degree.
       !image resize 2 2
       interpolation: cubic, linear, lanczos, nearest
 ```  
-Returns resized image, has limits to avoid OOM.
-  
-**When applied to video**: `!image resize fx fy [/*]`  
-Returns resized gif (gifs are stored as mp4). / specifies downscale filter. * specifies upscale filter. Applies downscale when no filter is specified.  
-
-To make gif 2x smaller: `!image resize 2 2 /`  
-To make gif 2x larger: `!image resize 2 2 *`  
-**Requires ffmpeg to be installed on host server.**
-
+Returns resized image, has limits to avoid OOM.  
 
 `!image denoise [filter_strength]: !image denoise 13`  
 Attempts to remove noise from image, may result in blurry images.  
@@ -227,3 +220,18 @@ Attempts to remove noise from image, may result in blurry images.
 
 `!image flip [v|h]: !image flip h`  
 Flips image vertically or horizontally.
+  
+#### [Video tools](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
+**Requires ffmpeg to be installed on host server.**  
+
+**When applied to video**: `!video resize fx fy [/*]`  
+Returns resized gif (gifs are stored as mp4).  
+`/` specifies downscale filter.  
+`*` specifies upscale filter.  
+Applies downscale when no filter is specified.  
+
+To make gif 2x smaller: `!image resize 2 2 /`  
+To make gif 2x larger: `!image resize 2 2 *`  
+
+**When applied to picture**: `!video animate` [-+]`  
+`+` specifies inverse animation direction, `-` is default.  
