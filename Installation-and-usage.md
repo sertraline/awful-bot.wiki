@@ -233,5 +233,5 @@ Applies downscale when no filter is specified.
 To make gif 2x smaller: `!image resize 2 2 /`  
 To make gif 2x larger: `!image resize 2 2 *`  
 
-**When applied to picture**: `!video animate` [-+]`  
+**When applied to picture**: `!video animate [-+]`  
 `+` specifies inverse animation direction, `-` is default.  
