@@ -37,6 +37,7 @@ For Windows: `python bot.py`
     * [Optical image recognition](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#optical-image-recognition)
     * [Translator](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#google-translate)
     * [Youtube downloads](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#youtube-dl)
+    * [Youtube search](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#youtube-search)
     * [VK downloads](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#vk-dl)
     * [Ping](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#ping)
     * [Shazam](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#shazam)
@@ -148,7 +149,7 @@ Returns weather for specified city.
 
 #### [Optical image recognition](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
 ```
-  Reply or send media with !ocr_eng command
+Reply or send media with !ocr_eng command
 Language list:
   [eng, rus, fra, jav, ell, hin, ita, chi, san, pol, ukr, deu, ara, spa]
 Reply to any image with command to OCR it.
@@ -173,6 +174,12 @@ Youtube-dl:
   !youdl@moe 360 http://link.to/thevideo
   Will download video in 360p
 Available quality: 360/480/720
+```  
+
+#### [Youtube search](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
+```
+Youtube search:
+  !youtube <song name>
 ```  
 
 #### [VK DL](https://github.com/sertraline/awful-bot/wiki/Installation-and-usage#contents)  
