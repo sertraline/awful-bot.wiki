@@ -234,4 +234,5 @@ To make gif 2x smaller: `!image resize 2 2 /`
 To make gif 2x larger: `!image resize 2 2 *`  
 
 **When applied to picture**: `!video animate [-+]`  
-`+` specifies inverse animation direction, `-` is default.  
+Returns animated image (360 degree rotation).  
+`+` specifies inverse animation direction, `-` is the default.  
